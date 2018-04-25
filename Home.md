@@ -7,12 +7,12 @@ Many time we face the situation where we would like to know about the list of de
 * ./depchecker <application name>
 * ./depchecker apache2
 
-** Limitations**
+**Limitations**
 This script has following limitations
 
        * Runs only on Debian
        * Usage section needs more contribution
 
-** LICENSE
+**LICENSE
 
  This script is licensed under APL V2
