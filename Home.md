@@ -4,7 +4,7 @@ Many time we face the situation where we would like to know about the list of de
 
 ## Usage
 
-* ./depchecker <application name>
+* ./depchecker \<application name>
 * ./depchecker apache2
 
 ## Limitations
